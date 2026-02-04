@@ -8,7 +8,6 @@
 
 [![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)](https://github.com/yourusername/DungeonPlugin/releases)
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://openjdk.org/)
-[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 [功能特性](#功能特性) • [安装](#安装) • [配置](#配置) • [命令](#命令) • [常见问题](#常见问题)
 
