@@ -1,0 +1,33 @@
+# Gradle
+.gradle/
+build/
+out/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+*.code-workspace
+
+# Eclipse
+.project
+.classpath
+.settings/
+bin/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plugin runtime
+/run/
+/logs/
+
+CLAUDE.md
+.claude/
+.serena/
+.ace-tool/
+.cursor/

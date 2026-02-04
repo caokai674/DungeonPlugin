@@ -1,0 +1,112 @@
+# Dungeon Definitions
+# This file contains all dungeon configurations
+
+dungeons:
+  # Example dungeon configuration
+  example_dungeon:
+    # Display name shown to players
+    display_name: "&6示例地下城"
+    # Description
+    description: "这是一个示例地下城配置"
+    # World name (will be prefixed with dungeon_template_)
+    world_name: "example"
+    # World border size
+    border_size: 100
+    # Time limit in seconds
+    time_limit: 300
+    # Number of inventory slots players can bring
+    inventory_slots: 9
+    # Spawn location (x,y,z)
+    spawn_location: "0,64,0"
+
+    # Multi-layer configuration
+    layers:
+      enabled: false
+      upper:
+        spawn_location: "0,100,0"
+        monsters:
+          - type: ZOMBIE
+            amount: 10
+            name: "&c腐烂的僵尸"
+      lower:
+        spawn_location: "0,50,0"
+        monsters:
+          - type: SKELETON
+            amount: 5
+            name: "&7骷髅弓箭手"
+
+    # Single layer monsters (used when layers.enabled=false)
+    monsters:
+      - type: ZOMBIE
+        amount: 5
+        name: "&c僵尸"
+      - type: SKELETON
+        amount: 3
+        name: "&7骷髅"
+
+    # Buff pool (player selects 1 of 3)
+    buffs:
+      - type: INCREASE_DAMAGE
+        level: 1
+        display_name: "&c力量强化"
+        description: "增加攻击伤害"
+      - type: RESISTANCE
+        level: 1
+        display_name: "&9护甲强化"
+        description: "减少受到的伤害"
+      - type: SPEED
+        level: 2
+        display_name: "&b迅捷移动"
+        description: "提升移动速度"
+
+    # Reward configuration
+    rewards:
+      first_clear:
+        S:
+          time_threshold: 240
+          items:
+            - "DIAMOND:5"
+            - "EMERALD:10"
+          commands:
+            - "give {player} gold_ingot 20"
+        A:
+          time_threshold: 180
+          items:
+            - "DIAMOND:3"
+            - "EMERALD:5"
+          commands: []
+        B:
+          time_threshold: 120
+          items:
+            - "DIAMOND:1"
+            - "EMERALD:3"
+          commands: []
+        C:
+          time_threshold: 0
+          items:
+            - "EMERALD:1"
+          commands: []
+      repeat_clear:
+        S:
+          time_threshold: 240
+          items:
+            - "DIAMOND:2"
+          commands: []
+        A:
+          time_threshold: 180
+          items:
+            - "DIAMOND:1"
+          commands: []
+        B:
+          time_threshold: 120
+          items:
+            - "EMERALD:3"
+          commands: []
+        C:
+          time_threshold: 0
+          items:
+            - "EMERALD:1"
+          commands: []
+
+    # Prerequisite dungeon (null for none)
+    prerequisite: null

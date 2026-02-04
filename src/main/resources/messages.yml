@@ -1,0 +1,112 @@
+# Message Configuration
+# Supports color codes with &
+
+prefix: "&8[&6地下城&8] "
+
+# General messages
+general:
+  no_permission: "&c你没有权限执行此命令！"
+  player_only: "&c此命令只能由玩家执行！"
+  unknown_command: "&c未知命令！使用 /dungeon help 查看帮助。"
+  reload_success: "&a配置重载成功！"
+  reload_fail: "&c配置重载失败！请检查控制台日志。"
+
+# Dungeon management messages
+dungeon:
+  created: "&a地下城 &e{dungeon} &a创建成功！"
+  deleted: "&a地下城 &e{dungeon} &a删除成功！"
+  already_exists: "&c地下城 &e{dungeon} &c已存在！"
+  not_found: "&c地下城 &e{dungeon} &c不存在！"
+  list_header: "&6=== 地下城列表 ==="
+  list_item: "&7- &e{dungeon} &7({status})"
+  list_empty: "&7暂无地下城"
+  border_set: "&a世界边界已设置为 &e{size} &a格！"
+  spawn_set: "&a出生点已设置！"
+
+# Enter/Exit messages
+session:
+  entering: "&a正在进入地下城 &e{dungeon}&a..."
+  entered: "&a你已进入 &e{dungeon}&a！"
+  leaving: "&a正在离开地下城..."
+  left: "&a你已离开地下城！"
+  already_in: "&c你已经在地下城中！"
+  not_in: "&c你当前不在地下城中！"
+  locked: "&c此地下城尚未解锁！请先完成 &e{prerequisite}"
+  cooldown: "&c你需要等待 &e{time} &c秒才能再次挑战此地下城！"
+  loading: "&e正在加载副本，请稍候..."
+  load_failed: "&c副本加载失败！请联系管理员。"
+
+# Inventory messages
+inventory:
+  slots_exceeded: "&c携带物品数量超出限制！最多 &e{max} &c格。"
+  invalid_slot: "&c无效的槽位编号：&e{slot}"
+  items_saved: "&a物品已保存，准备进入地下城..."
+  items_returned: "&a你的物品已返还！"
+  restored_on_login: "&a检测到你上次挑战失败，物品已恢复！"
+
+# Buff messages
+buff:
+  select_prompt: "&e请选择一个增益效果：&7/dungeon buff <1|2|3>"
+  buff_option: "&7{number}. &e{name} &7- {description}"
+  selected: "&a你选择了 &e{buff}&a！"
+  invalid_selection: "&c无效的选择！请选择 1-3。"
+  already_selected: "&c你已经选择过增益效果了！"
+  not_in_selection: "&c当前无法选择增益效果！"
+
+# Combat messages
+combat:
+  spawning: "&e正在生成怪物..."
+  monsters_spawned: "&c怪物已生成！共 &e{count} &c只！击败它们！"
+  no_monsters: "&7本地下城无需击杀怪物。"
+  monsters_remaining: "&7剩余怪物：&e{count}"
+  layer_cleared: "&a当前层已清理！正在传送到下一层..."
+  layer_started: "&e进入第 &c{layer} &e层！"
+  all_cleared: "&a恭喜！你击败了所有怪物！"
+
+# Timer messages
+timer:
+  started: "&e计时开始！限时 &c{time} &e秒"
+  warning: "&c警告！剩余时间：&e{time} &c秒"
+  countdown: "&c&l{time}"
+  timeout: "&c时间到！挑战失败！"
+
+# Result messages
+result:
+  victory: "&6=== 挑战成功 ==="
+  defeat: "&c=== 挑战失败 ==="
+  time_used: "&7用时：&e{time} &7秒"
+  grade: "&7评级：&e{grade}"
+  first_clear: "&a首次通关奖励！"
+  repeat_clear: "&7重复通关奖励"
+  rewards_given: "&a奖励已发放！"
+  unlocked_next: "&a解锁新地下城：&e{dungeon}"
+
+# Reward messages
+reward:
+  dispatching: "&e正在发放奖励..."
+  items_received: "&a你获得了 {count} 种物品奖励！"
+  items_dropped: "&e部分物品无法放入背包，已掉落在脚下！"
+  special_rewards: "&a你还获得了 {count} 项特殊奖励！"
+
+# Death messages
+death:
+  failed: "&c你已阵亡！挑战失败！"
+  respawning: "&e正在复活..."
+
+# Stats messages
+stats:
+  header: "&6=== 挑战统计 ==="
+  dungeon_stats: "&e{dungeon}&7: 最佳 &a{grade} &7({time}秒) | 通关 &e{clears} &7次"
+  no_records: "&7暂无挑战记录"
+
+# Admin messages
+admin:
+  teleported: "&a已传送到地下城 &e{dungeon} &a模板世界"
+  instances_cleared: "&a已清理 &e{count} &a个孤立副本"
+  info_header: "&6=== 地下城信息: {dungeon} ==="
+  info_world: "&7世界: &e{world}"
+  info_border: "&7边界: &e{size}"
+  info_time: "&7时限: &e{time}秒"
+  info_slots: "&7物品槽: &e{slots}"
+  info_layers: "&7多层: &e{enabled}"
+  info_prerequisite: "&7前置: &e{prerequisite}"

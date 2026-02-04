@@ -1,0 +1,49 @@
+name: DungeonPlugin
+version: ${version}
+main: com.example.dungeon.DungeonPlugin
+api-version: "1.21"
+authors: [Developer]
+description: "Advanced Dungeon Challenge System"
+
+# World generators
+# Use 'DungeonPlugin' or 'DungeonPlugin:void' as generator name in Multiverse
+default-world-generator: void
+
+# Required dependencies
+depend:
+  - Multiverse-Core
+
+# Optional dependencies
+softdepend:
+  - MythicMobs
+  - Vault
+  - PlaceholderAPI
+
+# Commands
+commands:
+  dungeon:
+    description: "Dungeon management commands"
+    usage: "/<command> [create|delete|list|tp|reload|setborder|setspawn|enter|leave|buff|stats]"
+    aliases: [dg, dun]
+
+# Permissions
+permissions:
+  dungeon.admin:
+    description: "Admin permissions - create/delete dungeons"
+    default: op
+    children:
+      dungeon.enter: true
+      dungeon.reload: true
+      dungeon.manage: true
+
+  dungeon.enter:
+    description: "Permission to enter dungeons"
+    default: true
+
+  dungeon.reload:
+    description: "Permission to reload config"
+    default: op
+
+  dungeon.manage:
+    description: "Permission to manage dungeons"
+    default: op

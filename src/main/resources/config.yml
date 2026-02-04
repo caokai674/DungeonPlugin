@@ -1,0 +1,47 @@
+# DungeonPlugin Configuration
+
+# General settings
+general:
+  # Debug mode - enable for verbose logging
+  debug: false
+  # Language (currently only zh_CN)
+  language: zh_CN
+
+# Death handling settings
+death_handling:
+  # Mode: FAIL (exit on death) | RESPAWN (respawn in place) | SPECTATOR (become spectator)
+  mode: "FAIL"
+  # Whether to keep inventory on death
+  keep_inventory: false
+  # Fail penalty settings
+  fail_penalty:
+    enabled: true
+    # Cooldown time in seconds after failure
+    cooldown: 300
+
+# Instance management
+instance:
+  # Maximum time to wait for world copy (seconds)
+  copy_timeout: 60
+  # Auto-cleanup orphan instances on startup
+  cleanup_on_startup: true
+  # Delete instance after player leaves (seconds)
+  delete_delay: 30
+
+# World settings
+world:
+  # Default border size for new dungeons
+  default_border_size: 100
+  # World generator (empty for void world, or specify a generator plugin name)
+  # Empty = use plugin's built-in VoidGenerator
+  # Example: "VoidGen" to use VoidGen plugin
+  generator: ""
+
+# Monster spawn settings
+monster:
+  # Maximum radius from spawn point to place monsters
+  spawn_radius: 15
+  # Minimum radius from spawn point (creates a ring)
+  spawn_min_radius: 5
+  # Delay in ticks before spawning monsters after challenge starts
+  spawn_delay: 20
